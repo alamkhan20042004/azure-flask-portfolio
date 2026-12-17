@@ -2,8 +2,8 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
-VERSION = "1.0"
-MESSAGE = "Welcome to my Azure CI/CD project!"
+VERSION = "2.0"
+MESSAGE = "Successfully Updated Through Automated CI/CD Pipeline!"
 
 @app.route('/')
 def home():
